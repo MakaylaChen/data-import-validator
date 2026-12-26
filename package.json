@@ -1,5 +1,6 @@
 {
-  "name": "row-preflight",
+  "name": "data-import-validator",
+  "description": "批量导入前的数据校验工具。一次找出缺失字段、格式错误和重复编号，按原始行号生成报告。校验规则可自定义，使用 TypeScript 实现。",
   "private": true,
   "type": "module",
   "engines": {
